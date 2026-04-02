@@ -1,0 +1,24 @@
+{
+  "emitente": {
+    "razao_social": "Sua Empresa Ltda",
+    "cnpj": "00000000000000",
+    "email": "seuemail@exemplo.com",
+    "telefone": ""
+  },
+  "certificado": {
+    "pfx_path": "certificados/certificado.pfx",
+    "pfx_senha": "SENHA_DO_CERTIFICADO"
+  },
+  "nfse": {
+    "ambiente": "producao",
+    "codigo_municipio": "4106902",
+    "codigo_servico": "13.03.01",
+    "im": "",
+    "nbs": "114081200",
+    "aliquota_iss": 3.0,
+    "aliquota_simples_nacional": 6.0,
+    "op_simples_nacional": "3",
+    "reg_ap_trib_sn": "1",
+    "reg_esp_trib": "0"
+  }
+}

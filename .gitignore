@@ -1,0 +1,19 @@
+# Configuração com dados reais
+config/config.json
+config/nfse_seq.json
+
+# Certificados e chaves privadas
+certificados/
+
+# Arquivos gerados
+saida/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
